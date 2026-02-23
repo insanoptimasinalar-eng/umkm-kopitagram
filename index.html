@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kopitagram Malabar - Cafe Hits di Bogor</title>
-    <meta name="description" content="Kopitagram Malabar Bogor - 1,580 ulasan Google, rating 4.7. Live music weekend, kopi susu gula aren, cocok untuk WFC & nugas!">
+    <title>Kopitagram Malabar - Cafe Hits di Bogor dengan Live Music</title>
+    <meta name="description" content="Kopitagram Malabar Bogor - 1,580 ulasan Google rating 4.7. Cafe hits dengan live music weekend, cozy & outdoor seating.">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
             --primary: #7C3AED;
-            --secondary: #A855F7;
+            --secondary: #A78BFA;
             --dark: #2E1065;
-            --light: #FAF5FF;
-            --pink: #FCE7F3;
+            --light: #F5F3FF;
+            --cream: #EDE9FE;
         }
         body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: var(--dark); background: var(--light); }
         
@@ -38,10 +38,6 @@
         .feature-icon { font-size: 3rem; margin-bottom: 1rem; }
         .feature h3 { color: var(--primary); margin-bottom: 0.5rem; }
         
-        .live-music { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; padding: 3rem; border-radius: 25px; text-align: center; margin-bottom: 3rem; }
-        .live-music h2 { font-size: 2rem; margin-bottom: 1rem; }
-        .live-music p { font-size: 1.2rem; opacity: 0.9; }
-        
         .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
         .menu-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
         .menu-img { height: 160px; background: linear-gradient(135deg, var(--primary), var(--secondary)); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; }
@@ -50,12 +46,17 @@
         .menu-content p { color: #666; font-size: 0.9rem; margin-bottom: 0.8rem; }
         .price { font-size: 1.2rem; font-weight: bold; color: var(--primary); }
         
+        .schedule { background: white; padding: 2rem; border-radius: 20px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .schedule h3 { color: var(--primary); margin-bottom: 1rem; font-size: 1.5rem; }
+        .day { padding: 1rem; margin: 0.5rem 0; border-radius: 10px; background: var(--light); }
+        .day.live { background: #FEF3C7; }
+        
         .location-card { background: white; border-radius: 25px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.1); }
         .location-header { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; padding: 2rem; }
         .location-header h3 { font-size: 1.8rem; }
         .location-body { padding: 2rem; }
         .info-item { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; font-size: 1.1rem; }
-        .info-icon { width: 45px; height: 45px; background: var(--light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; }
+        .info-icon { width: 45px; height: 45px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; }
         
         .cta { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; padding: 5rem 2rem; text-align: center; }
         .cta h2 { font-size: 2.5rem; margin-bottom: 1rem; }
@@ -66,10 +67,7 @@
         footer { background: var(--dark); color: white; padding: 2rem; text-align: center; }
         footer p { opacity: 0.8; }
         
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2.2rem; }
-            .section { padding: 3rem 1.5rem; }
-        }
+        @media (max-width: 768px) { .hero h1 { font-size: 2.2rem; } }
     </style>
 </head>
 <body>
@@ -82,7 +80,7 @@
     <section class="hero">
         <div>
             <h1>Kopitagram Malabar</h1>
-            <p>Cafe Hits di Bogor dengan Live Music</p>
+            <p>Cafe Hits di Bogor dengan Live Music Weekend</p>
             <p style="font-size: 1rem; opacity: 0.8;">Dekat Stasiun Bogor & Kebun Raya Bogor</p>
             <br>
             <div class="rating-badge">⭐ 4.7 (1,580 ulasan)</div>
@@ -95,30 +93,34 @@
             <div class="feature">
                 <div class="feature-icon">🎸</div>
                 <h3>Live Music</h3>
-                <p>Live music every weekend (Fri-Sun)</p>
+                <p>Live music setiap Jumat, Sabtu & Minggu sore</p>
             </div>
             <div class="feature">
-                <div class="feature-icon">📶</div>
-                <h3>WFC Friendly</h3>
-                <p>WiFi cepat, colokan tersedia, cocok nugas</p>
+                <div class="feature-icon">📍</div>
+                <h3>Lokasi Strategis</h3>
+                <p>Dekat stasiun Bogor & Kebun Raya, nyaman bukan di pinggir jalan</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💻</div>
+                <h3>Cozy untuk WFC</h3>
+                <p>Banyak colokan & wifi, cocok untuk nugas/work from cafe</p>
             </div>
             <div class="feature">
                 <div class="feature-icon">🪑</div>
-                <h3>Banyak Kursi</h3>
-                <p>Area indoor & outdoor yang luas</p>
-            </div>
-            <div class="feature">
-                <div class="feature-icon">☕</div>
-                <h3>Kopi Enak</h3>
-                <p>Kopi Susu Gula Aren signature!</p>
+                <h3>Ruang Luas</h3>
+                <p>Area indoor & outdoor, kursi nyaman</p>
             </div>
         </div>
     </section>
     
     <section class="section">
-        <div class="live-music">
-            <h2>🎸 Live Music Weekends!</h2>
-            <p>Nikmati hiburan live music setiap Jumat, Sabtu, & Minggu mulai pk 17:00</p>
+        <h2 class="section-title">Jadwal Live Music 🎵</h2>
+        <div class="schedule">
+            <h3>Live Music Schedule</h3>
+            <div class="day">Senin - Kamis: Tutup</div>
+            <div class="day live">Jumat: 17:00 - 21:00</div>
+            <div class="day live">Sabtu: 17:00 - 21:00</div>
+            <div class="day live">Minggu: 17:00 - 21:00</div>
         </div>
     </section>
     
@@ -129,46 +131,34 @@
                 <div class="menu-img">🧋</div>
                 <div class="menu-content">
                     <h3>Kopi Susu Gula Aren</h3>
-                    <p>Signature drink - wajib coba!</p>
-                    <div class="price">Rp 28.000</div>
+                    <p>Signature drink andalan</p>
+                    <div class="price">Rp 30.000</div>
                 </div>
             </div>
             <div class="menu-card">
                 <div class="menu-img">🧀</div>
                 <div class="menu-content">
                     <h3>Mac and Cheese</h3>
-                    <p>Makaroni kejunya creamy & lezat</p>
+                    <p>Macaroni dengan saus kejunya - favorit!</p>
                     <div class="price">Rp 35.000</div>
                 </div>
             </div>
             <div class="menu-card">
-                <div class="menu-img">🥐</div>
+                <div class="menu-img">🥓</div>
                 <div class="menu-content">
-                    <h3>Croissant</h3>
-                    <p>Pastry renyah untuk teman kopi</p>
-                    <div class="price">Rp 22.000</div>
+                    <h3>Nachos</h3>
+                    <p>Cemilan perfect buat sharing</p>
+                    <div class="price">Rp 28.000</div>
                 </div>
             </div>
             <div class="menu-card">
-                <div class="menu-img">🍟</div>
+                <div class="menu-img">☕</div>
                 <div class="menu-content">
-                    <h3>Nachos</h3>
-                    <p>Camilan perfect untuk sharing</p>
+                    <h3>Cappuccino</h3>
+                    <p>Kopi classics</p>
                     <div class="price">Rp 25.000</div>
                 </div>
             </div>
-        </div>
-    </section>
-    
-    <section class="section">
-        <h2 class="section-title">Ulasan Pelanggan</h2>
-        <div class="review" style="background: white; padding: 1.5rem; border-radius: 15px; margin-bottom: 1rem;">
-            <p style="font-style: italic; color: #555; margin-bottom: 0.5rem;">"Cozy place, pretty affordable drink and food, good service and atmosphere."</p>
-            <p style="color: var(--primary); font-weight: 500;">⭐⭐⭐⭐⭐ - Google Review</p>
-        </div>
-        <div class="review" style="background: white; padding: 1.5rem; border-radius: 15px;">
-            <p style="font-style: italic; color: #555; margin-bottom: 0.5rem;">"Good coffee and food are tasty, the staff are responsive and friendly."</p>
-            <p style="color: var(--primary); font-weight: 500;">⭐⭐⭐⭐⭐ - Google Review</p>
         </div>
     </section>
     
@@ -197,12 +187,12 @@
     
     <section class="cta">
         <h2>Yuk Hangout di Kopitagram! 🎵</h2>
-        <p>Tempat perfect untuk nugas, meetup, atau nikmati live music weekend</p>
+        <p>Nikmati live music, kopi enak & suasana cozy bareng teman</p>
         <a href="https://instagram.com/kopitagram.malabar" class="btn" target="_blank">📸 Instagram</a>
     </section>
     
     <footer>
-        <p>&copy; 2026 Kopitagram Malabar. All rights reserved.</p>
+        <p>&copy; 2026 Kopitagram Malabar Bogor. All rights reserved.</p>
     </footer>
 </body>
 </html>
